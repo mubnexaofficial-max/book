@@ -1,0 +1,10 @@
+{
+  "name": "BooksTroupe",
+  "short_name": "BooksTroupe",
+  "description": "Books, stationery & study materials – Rayagada",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0b1160",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

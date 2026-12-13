@@ -1,0 +1,32 @@
+/* Design tokens – change brand colours / radii here only. */
+:root {
+  --navy: #0b1160;
+  --navy-2: #1a2380;
+  --navy-3: #2a2fa8;
+  --orange: #ff6a13;
+  --orange-2: #ff8a3d;
+  --ink: #101436;
+  --muted: #6b7194;
+  --line: #e7e9f5;
+  --bg: #f6f7fc;
+  --card: #ffffff;
+  --ok: #12a05c;
+  --warn: #d97706;
+  --bad: #dc2626;
+  --star: #ffb020;
+
+  --r-sm: 10px;
+  --r-md: 14px;
+  --r-lg: 20px;
+  --r-xl: 28px;
+
+  --sh-1: 0 1px 2px rgba(11, 17, 96, 0.05), 0 4px 14px rgba(11, 17, 96, 0.06);
+  --sh-2: 0 10px 30px rgba(11, 17, 96, 0.12);
+  --sh-3: 0 24px 60px rgba(11, 17, 96, 0.2);
+
+  --font: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --safe-b: env(safe-area-inset-bottom, 0px);
+  --safe-t: env(safe-area-inset-top, 0px);
+  --tab-h: 62px;
+  --max: 1280px;
+}
